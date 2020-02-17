@@ -3,7 +3,7 @@
 ## Presentazioni 
 Ciao ti diamo il benvenuto in questo progetto.
 Noi siamo Simone; Andrea; e Marian (chiamato amorevolmente Mario), siamo i fondatori di questa pagina, il nostro intento è quello di sviluppare un gioco.
-Non abbiamo nessun tipo di pretesa da questo progetto, infatti il nostro scopo è quello di condividere la nostra passione per l’informatica e..... perchè no anche quello di migliorare.
+Non abbiamo nessun tipo di pretesa da questo progetto, infatti il nostro scopo è quello di condividere la nostra passione per l’informatica e..... perchè no anche quello di migliorare le nostre skills di programmazione.
 
 ## gameplay
 Il gameplay di ATextGameStory è molto particolare, prima di tutto, essendo un text game, è sprovvisto di motore grafico (escludendo l’ASCII ovviamente), avrà una componente audio molto presente e complessa che guiderà il player nell’immaginare la mappa che non può vedere con i suoi occhi, ci sarà un narratore omnisciente che apparirà solo nei momenti più importanti e poi una coscienza (quella della persona che stai controllando) che invece ti guiderà e ti accompagnerà per tutta la tua esperienza di gioco.
