@@ -13,9 +13,7 @@ Il gameplay di ATextGameStory è molto particolare, prima di tutto, essendo un t
 in questo momento la storia è ancora in una fase di definizione, ma in modo generale dovrebbe essere qualcosa del genere:
 Ti trovi su una pianeta a te sconosciuto, la tua astronave (con la quale sei fuggito dal tuo pianeta natale) si è schiantata da qualche parte nei dintorni e tu ti svegli sdraiato per terra scosso da un rumore che attira la tua attenzione............. controlli un personaggio che non sei propriamente tu ma è il corpo di un altra persona (che ha fallito nel completare l’arduo compito..........), ti starai chiedendo quale arduo compito... devi uscire dal cratere creato dalla tua navicella al momento dello schianto, ma c’è solo un problema sei ceco, infatti l’atmosfera del pianeta in cui ti trovi è piena di polvere che accumulandosi sugli  occhi ti impedisce di vedere.
               
-**Per sc
-***
-oprire il resto della storia c’è un solo modo Giocare**     
+** Per scoprire il resto della storia c’è un solo modo Giocare **     
 
 ## Robe tecniche da nerd
 Ciao se non sei un nerd come noi non ti consiglio neanche di buttare l’occhio al di sotto di questa scritta intanto non ci capirai nulla :)
